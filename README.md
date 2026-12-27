@@ -115,37 +115,3 @@ The app uses the following Android permissions/features:
 
 > For best alarm reliability, allow notifications/exact alarms and disable battery restrictions for the app (varies by device).
 
-## Screenshots
-
-_Add screenshots here (recommended for portfolio/GitHub):_
-
-- Home Dashboard
-- Add/Edit Medicine
-- Alarm Screen
-- History
-- Calendar
-- Insights
-- AI Assistant
-
-## Notes / Limitations
-
-- The AI Assistant provides **general information only** and is **not a substitute for professional medical advice**.
-- Alarm behavior can vary by Android manufacturer due to battery optimization and background restrictions.
-- This project is intended for educational/demo purposes.
-
-## Future Improvements
-
-- Cloud backup/sync
-- Caregiver/family notifications
-- Medicine refill reminders
-- Multi-language support
-- Better offline AI/ML features (e.g., medicine label OCR)
-
-## Author
-
-**Sami Ullah**  
-GitHub: [Sami-009](https://github.com/Sami-009)
-
-## License
-
-This project is for educational purposes. Add a license if you plan to distribute it publicly.
